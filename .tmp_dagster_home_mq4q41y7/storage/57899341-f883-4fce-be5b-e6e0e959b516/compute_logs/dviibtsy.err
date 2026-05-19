@@ -1,0 +1,10 @@
+2026-05-18 11:31:24 +0000 - dagster - DEBUG - __ASSET_JOB - 57899341-f883-4fce-be5b-e6e0e959b516 - 2491 - LOGS_CAPTURED - Capturing logs for process (pid: 2491).
+2026-05-18 11:31:24 +0000 - dagster - DEBUG - __ASSET_JOB - 57899341-f883-4fce-be5b-e6e0e959b516 - 2491 - load_to_postgres - STEP_START - Started execution of step "load_to_postgres".
+2026-05-18 11:31:24 +0000 - dagster - DEBUG - __ASSET_JOB - 57899341-f883-4fce-be5b-e6e0e959b516 - load_to_postgres - Loading file from: /app/.tmp_dagster_home_mq4q41y7/storage/structured_data using PickledObjectFilesystemIOManager...
+2026-05-18 11:31:24 +0000 - dagster - DEBUG - __ASSET_JOB - 57899341-f883-4fce-be5b-e6e0e959b516 - 2491 - load_to_postgres - LOADED_INPUT - Loaded input "structured_data" using input manager "io_manager", from output "result" of step "structured_data"
+2026-05-18 11:31:24 +0000 - dagster - DEBUG - __ASSET_JOB - 57899341-f883-4fce-be5b-e6e0e959b516 - 2491 - load_to_postgres - STEP_INPUT - Got input "structured_data" of type "Any". (Type check passed).
+2026-05-18 11:31:29 +0000 - dagster - DEBUG - __ASSET_JOB - 57899341-f883-4fce-be5b-e6e0e959b516 - 2491 - load_to_postgres - STEP_OUTPUT - Yielded output "result" of type "Any". (Type check passed).
+2026-05-18 11:31:29 +0000 - dagster - DEBUG - __ASSET_JOB - 57899341-f883-4fce-be5b-e6e0e959b516 - load_to_postgres - Writing file at: /app/.tmp_dagster_home_mq4q41y7/storage/load_to_postgres using PickledObjectFilesystemIOManager...
+2026-05-18 11:31:30 +0000 - dagster - DEBUG - __ASSET_JOB - 57899341-f883-4fce-be5b-e6e0e959b516 - 2491 - load_to_postgres - ASSET_MATERIALIZATION - Materialized value load_to_postgres.
+2026-05-18 11:31:30 +0000 - dagster - DEBUG - __ASSET_JOB - 57899341-f883-4fce-be5b-e6e0e959b516 - 2491 - load_to_postgres - HANDLED_OUTPUT - Handled output "result" using IO manager "io_manager"
+2026-05-18 11:31:30 +0000 - dagster - DEBUG - __ASSET_JOB - 57899341-f883-4fce-be5b-e6e0e959b516 - 2491 - load_to_postgres - STEP_SUCCESS - Finished execution of step "load_to_postgres" in 5.99s.

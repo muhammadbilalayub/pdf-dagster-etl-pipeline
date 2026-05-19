@@ -1,0 +1,35 @@
+services:
+
+  dagster:
+    build: .
+    container_name: dagster_container
+
+    command: dagster dev -f dagster_pipeline/definitions.py -h 0.0.0.0 -p 3000
+
+    ports:
+      - "3000:3000"
+
+    volumes:
+      - .:/app
+
+    env_file:
+      - .env
+
+
+  streamlit:
+    build: .
+    container_name: streamlit_container
+
+    command: streamlit run streamlit_app.py --server.port 8501 --server.address 0.0.0.0
+
+    ports:
+      - "8501:8501"
+
+    volumes:
+      - .:/app
+
+    env_file:
+      - .env
+
+    depends_on:
+      - dagster

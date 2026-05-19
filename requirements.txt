@@ -1,0 +1,9 @@
+dagster
+dagster-webserver
+streamlit
+pandas
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pdfplumber
+reportlab
